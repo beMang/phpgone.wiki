@@ -2,4 +2,6 @@
 
 La documentation de phpgone est mise à jour le plus possible.
 
-Actuellement elle est écrite pour la version 1.0.0
+[Getting started](https://github.com/beMang/phpgone/wiki/Getting-started)
+
+Actuellement elle est écrite pour la version **1.0.0**
