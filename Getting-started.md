@@ -5,7 +5,7 @@ Pour installer phpgone, vous avez besoin de composer.
 
 ```composer create-project bemang/phpgone```
 
-Voila, c'est tout, le projet est déjà prêt !
+Voila, c'est tout, le projet est déjà prêt ! (Executer cette commande pour être sur : ```./vendor/bin/robo creat:tmp-dir```
 
 ## Setup Routes
 Les routes sont configurées dans le fichier de configuration app/config.php .
