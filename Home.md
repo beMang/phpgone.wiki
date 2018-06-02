@@ -1,3 +1,5 @@
 # Documentation phpgone
 
-La documentation de phpgone sera écrite lorsque la version 1.0.0 du framework sortira.
+La documentation de phpgone est mise à jour le plus possible.
+
+Actuellement elle est écrite pour la version 1.0.0
